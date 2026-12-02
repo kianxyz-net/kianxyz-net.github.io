@@ -279,6 +279,25 @@
       background: #000;
     }
 
+    .video-embed {
+      position: relative;
+      width: 100%;
+      max-width: 850px;
+      aspect-ratio: 16 / 9;
+      margin-top: 24px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .video-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
     /* ---------- Figures ---------- */
     figure {
       margin: 24px 0 0 0;
@@ -299,6 +318,20 @@
 
     figure.schematic img {
       border-radius: 0;
+    }
+
+    figure.chart {
+      background: #f4f2ec;
+      padding: 16px;
+      border-radius: 10px;
+    }
+
+    figure.chart img {
+      border-radius: 0;
+    }
+
+    figure.chart figcaption {
+      color: #5b6470;
     }
 
     figcaption {
@@ -368,6 +401,7 @@
     <div class="nav-inner">
       <a href="#work">Work</a>
       <a href="#computer-vision">Computer Vision</a>
+      <a href="#neural-relay">Neural Relay</a>
       <a href="#biosensor">Biosensor</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
@@ -397,11 +431,15 @@
       <div class="cards">
 
         <a class="card" href="#computer-vision">
-          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
-            <circle cx="16" cy="14" r="6"/>
-            <circle cx="48" cy="14" r="6"/>
-            <path d="M18 19 L30 45 M46 19 L34 45"/>
-            <circle cx="32" cy="51" r="5" fill="currentColor"/>
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 56 H34 L31 49 H13 Z"/>
+            <path d="M22 49 V40" stroke-width="7"/>
+            <path d="M22 38 L40 21" stroke-width="7"/>
+            <path d="M43 22 L50 29" stroke-width="6"/>
+            <rect x="45.5" y="29" width="9" height="5" rx="1.5" fill="currentColor"/>
+            <path d="M47 34 L44 39 L47 46 M53 34 L56 39 L53 46"/>
+            <circle cx="22" cy="37" r="3" fill="var(--surface)" stroke="none"/>
+            <circle cx="41" cy="20" r="3" fill="var(--surface)" stroke="none"/>
           </svg>
           <h3>Robotic Arm - Stereo Object Detection</h3>
           <p>Two webcams locate objects in 3D and send pick coordinates to a robot arm.</p>
@@ -411,6 +449,19 @@
             <li>YOLOv8</li>
             <li>Stereo Vision</li>
             <li>Modbus TCP</li>
+          </ul>
+        </a>
+
+        <a class="card" href="#neural-relay">
+          <svg aria-hidden="true" style="width:84px;height:70px;margin-bottom:2px" viewBox="4 2 116 96" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M68 58 L68 62 L75 69" stroke-width="1.5"/><path d="M10 50 L8 36 L14 26 L24 22 L28 13 L42 8 L54 10 L62 6 L74 8 L80 13 L92 13 L101 20 L109 24 L113 36 L110 46 L116 55 L112 66 L104 70 L99 74 L101 92 L93 94 L87 77 L78 77 L73 83 L60 85 L52 79 L40 81 L31 74 L21 73 L13 63 Z" stroke-width="2.2"/><path d="M52 30 L52 24 L44 16" stroke-width="1.5"/><path d="M68 30 L68 26 L76 20 L88 20" stroke-width="1.5"/><path d="M46 36 L36 36 L29 29 L21 29" stroke-width="1.5"/><path d="M46 40 L16 40" stroke-width="1.5"/><path d="M46 44 L34 44 L26 52 L17 52" stroke-width="1.5"/><path d="M46 48 L38 48 L30 58" stroke-width="1.5"/><path d="M46 52 L42 56 L42 64 L36 69" stroke-width="1.5"/><path d="M74 36 L84 36 L92 28 L101 28" stroke-width="1.5"/><path d="M74 40 L106 40" stroke-width="1.5"/><path d="M74 44 L90 44 L98 52 L107 52" stroke-width="1.5"/><path d="M74 48 L84 48 L94 60" stroke-width="1.5"/><path d="M74 52 L78 56 L78 64 L86 70" stroke-width="1.5"/><path d="M52 58 L52 66 L47 71" stroke-width="1.5"/><path d="M52 30 V33 M52 55 V58" stroke-width="1.5"/><path d="M60 55 V58" stroke-width="1.5"/><path d="M68 30 V33 M68 55 V58" stroke-width="1.5"/><path d="M46 36 H49 M71 36 H74" stroke-width="1.5"/><path d="M46 40 H49 M71 40 H74" stroke-width="1.5"/><path d="M46 44 H49 M71 44 H74" stroke-width="1.5"/><path d="M46 48 H49 M71 48 H74" stroke-width="1.5"/><path d="M46 52 H49 M71 52 H74" stroke-width="1.5"/><rect x="49" y="33" width="22" height="22" rx="2.5" stroke-width="2.2"/><rect x="53" y="37" width="14" height="14" rx="1.5" fill="currentColor" stroke="none"/><circle cx="44" cy="16" r="1.9" fill="currentColor" stroke="none"/><circle cx="88" cy="20" r="1.9" fill="currentColor" stroke="none"/><circle cx="21" cy="29" r="1.9" fill="currentColor" stroke="none"/><circle cx="16" cy="40" r="1.9" fill="currentColor" stroke="none"/><circle cx="17" cy="52" r="1.9" fill="currentColor" stroke="none"/><circle cx="30" cy="58" r="1.9" fill="currentColor" stroke="none"/><circle cx="36" cy="69" r="1.9" fill="currentColor" stroke="none"/><circle cx="101" cy="28" r="1.9" fill="currentColor" stroke="none"/><circle cx="106" cy="40" r="1.9" fill="currentColor" stroke="none"/><circle cx="107" cy="52" r="1.9" fill="currentColor" stroke="none"/><circle cx="94" cy="60" r="1.9" fill="currentColor" stroke="none"/><circle cx="86" cy="70" r="1.9" fill="currentColor" stroke="none"/><circle cx="47" cy="71" r="1.9" fill="currentColor" stroke="none"/><circle cx="75" cy="69" r="1.9" fill="currentColor" stroke="none"/><path d="M60 58 L60 77" stroke-width="1.5"/><circle cx="60" cy="77" r="1.9" fill="currentColor" stroke="none"/><path d="M60 33 V16" stroke-width="1.5"/><circle cx="60" cy="16" r="1.9" fill="currentColor" stroke="none"/></svg>
+          <h3>Neural Relay - Brain Computer Interface</h3>
+          <p>Decodes imagined hand squeeze from 8-channel EEG in real time and triggers a stimulator.</p>
+          <p class="result">70% of imagery detected, 0.23 false positives/min</p>
+          <ul class="chips">
+            <li>Python</li>
+            <li>CSP + LDA</li>
+            <li>PiEEG-8</li>
+            <li>Raspberry Pi</li>
           </ul>
         </a>
 
@@ -494,6 +545,67 @@
         rel="noopener noreferrer">
         View Code on GitHub
       </a>
+
+    </section>
+
+    <section id="neural-relay">
+
+      <h2>Brain-Computer Interface</h2>
+
+      <h3 class="project-title">Neural Relay - Brain Computer Interface</h3>
+
+      <p>
+        UC Berkeley EE 194 final project with Amin Mobedi. One person imagines
+        squeezing their hand, and the system detects it from EEG and triggers
+        a stimulator on a second person's hand.
+      </p>
+
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/Jai7DtH3pCY"
+          title="Neural Relay demo video"
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+
+      <h3>System</h3>
+
+      <ul>
+        <li>8-channel EEG over motor cortex recorded with a PiEEG-8 on a Raspberry Pi, streamed over Wi-Fi to a laptop</li>
+        <li>CSP + LDA decoder on 8-20 Hz band power, with a decision layer that decides when to fire</li>
+        <li>ESP32 and relay gate the stimulator, with rate limiting and a fail-safe default of no stimulation</li>
+      </ul>
+
+      <h3>Result</h3>
+
+      <p>
+        On held-out recordings, run once after the decoder and thresholds were
+        fixed, the system detected 14 of 20 imagery periods (70%) with 0.23
+        false positives per minute and a 3.9 s median latency. A time-shifted
+        label baseline gave 35% hits at 2.0 false positives per minute. On
+        replayed EEG, the decoder fired the real stimulator for 7 of 10 cues
+        with no false positives.
+      </p>
+
+      <figure class="chart">
+        <img
+          src="neural-relay-timeline.png"
+          alt="Decoder imagery probability over time with on and off thresholds. Shaded imagery periods are marked as three hits and one miss."
+          loading="lazy">
+        <figcaption>Decoder output on held-out data: imagery probability over time, with three hits and one miss.</figcaption>
+      </figure>
+
+      <ul class="chips">
+        <li>Python</li>
+        <li>MNE-Python</li>
+        <li>pyRiemann</li>
+        <li>scikit-learn</li>
+        <li>PiEEG-8</li>
+        <li>Raspberry Pi</li>
+        <li>ESP32</li>
+      </ul>
 
     </section>
 
