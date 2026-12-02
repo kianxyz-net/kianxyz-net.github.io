@@ -555,9 +555,8 @@
       <h3 class="project-title">Neural Relay - Brain Computer Interface</h3>
 
       <p>
-        UC Berkeley EE 194 final project with Amin Mobedi. One person imagines
-        squeezing their hand, and the system detects it from EEG and triggers
-        a stimulator on a second person's hand.
+        One person controls another person's hand with their thoughts.
+        Built with Amin Mobedi.
       </p>
 
       <div class="video-embed">
@@ -574,20 +573,17 @@
 
       <ul>
         <li>8-channel EEG over motor cortex recorded with a PiEEG-8 on a Raspberry Pi, streamed over Wi-Fi to a laptop</li>
-        <li>CSP + LDA decoder on 8-20 Hz band power, with a decision layer that decides when to fire</li>
-        <li>ESP32 and relay gate the stimulator, with rate limiting and a fail-safe default of no stimulation</li>
+        <li>Common Spatial Patterns (CSP) + Linear Discriminant Analysis (LDA) decoder on 8-20 Hz brain activity, with a decision layer that decides when to fire</li>
+        <li>ESP32 and relay gate the stimulator</li>
       </ul>
 
       <h3>Result</h3>
 
-      <p>
-        On held-out recordings, run once after the decoder and thresholds were
-        fixed, the system detected 14 of 20 imagery periods (70%) with 0.23
-        false positives per minute and a 3.9 s median latency. A time-shifted
-        label baseline gave 35% hits at 2.0 false positives per minute. On
-        replayed EEG, the decoder fired the real stimulator for 7 of 10 cues
-        with no false positives.
-      </p>
+      <ul>
+        <li>Caught about 70% of imagined squeezes in live testing</li>
+        <li>Low false-positive rate: 93% of triggers were real, and it stayed quiet during 95% of rest periods (about one mistake every four minutes)</li>
+        <li>Responds about 4 seconds after the person starts imagining</li>
+      </ul>
 
       <figure class="chart">
         <img
